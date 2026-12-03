@@ -1,5 +1,11 @@
 ![header](https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,100:0f3460&height=220&section=header&text=Eunsoo%20Jang&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=45)
 
+<div align="center">
+
+<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=gabury1&hide_border=true&theme=tokyonight" />
+
+</div>
+
 ### 🧰 STACK
 
 **Backend**
@@ -44,14 +50,3 @@
 <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=anthropic&logoColor=white">
 <img src="https://img.shields.io/badge/MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white">
 <img src="https://img.shields.io/badge/Codex%20CLI-412991?style=flat-square&logo=openai&logoColor=white">
-
----
-
-### 📊 활동
-
-<div align="center">
-
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=gabury1&hide_border=true&theme=tokyonight" />
-
-</div>
-
