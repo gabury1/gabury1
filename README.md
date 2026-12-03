@@ -50,3 +50,15 @@
 <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=anthropic&logoColor=white">
 <img src="https://img.shields.io/badge/MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white">
 <img src="https://img.shields.io/badge/Codex%20CLI-412991?style=flat-square&logo=openai&logoColor=white">
+
+### 🛠 TOOLS
+
+<div align="center">
+
+<a href="https://github.com/gabury1/newbie-job-hunt"><img src="https://raw.githubusercontent.com/gabury1/gabury1/output/cards/newbie-job-hunt.svg" width="400" alt="newbie-job-hunt"></a>
+<a href="https://github.com/gabury1/fleetmux"><img src="https://raw.githubusercontent.com/gabury1/gabury1/output/cards/fleetmux.svg" width="400" alt="fleetmux"></a>
+<br>
+<a href="https://github.com/T-Gates/tm-mode"><img src="https://raw.githubusercontent.com/gabury1/gabury1/output/cards/tm-mode.svg" width="400" alt="tm-mode"></a>
+<a href="https://yuumi.wiki"><img src="https://raw.githubusercontent.com/gabury1/gabury1/output/cards/yuumiwiki.svg" width="400" alt="yuumiwiki"></a>
+
+</div>
