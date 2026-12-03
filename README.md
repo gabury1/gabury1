@@ -1,6 +1,6 @@
 ![header](https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,100:0f3460&height=220&section=header&text=Eunsoo%20Jang&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=45)
 
-### 🧰 다루는 것
+### 🧰 STACK
 
 **Backend**
 <br>
