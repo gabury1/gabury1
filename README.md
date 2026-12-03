@@ -4,6 +4,10 @@
 
 <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=gabury1&hide_border=true&theme=tokyonight" />
 
+<br>
+
+<i>Even in this darkest of nights, I see.. the Moonlight..</i>
+
 </div>
 
 ### 🧰 STACK
