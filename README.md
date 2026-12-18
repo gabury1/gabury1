@@ -1,9 +1,9 @@
-<a href="https://github.com/gabury1"><img src="./assets/header.svg" width="100%" alt="Eunsoo Jang · Backend · Infra Engineer"></a>
+<a href="https://github.com/gabury1"><img src="./assets/header.svg" width="100%" alt="Euns Chang · Backend · Infra Engineer"></a>
 
 ## 👋 안녕하세요, 장은수입니다
 
 백엔드와 인프라를 주로 다루고 있습니다. 하지만 FE, 펌웨어, 클라이언트, 기획도 할 줄 압니다!<br>
-고등학생 때부터 개발을 시작했고, 실 트래픽을 받아보고 싶어서 2년간 창업 프로젝트 두 개와 외주 한 건을 했습니다.<br>
+고등학생 때부터 개발을 시작했고, 실 트래픽을 받아보고 싶어서 2년간 외주 한 건, 창업 프로젝트를 두 건 했습니다.<br>
 지금은 SW마에스트로 17기 과정을 마치고 스타트업에서 백엔드 엔지니어로 일할 자리를 찾고 있습니다.
 
 제가 작업하는 방식은요, Raspberry Pi 5 한 대 위에 tmux로 클로드코드 세션들을 올려두고 작업합니다.<br>
@@ -15,7 +15,7 @@ Mattermost와 OpenClaw를 이용해서 각종 일정/자산/커리어 관리를 
 
 [velog](https://velog.io/@gabury1) · [yuumi.wiki](https://yuumi.wiki)
 
-## 🚀 만든 것
+## 🚀 Projects
 
 | 프로젝트 | 무엇을 하나 |
 | --- | --- |
@@ -26,13 +26,13 @@ Mattermost와 OpenClaw를 이용해서 각종 일정/자산/커리어 관리를 
 | 📖 [**yuumi.wiki**](https://yuumi.wiki) | 개발 기술사전 웹사이트 |
 | 🥚 [**newbie‑job‑hunt**](https://github.com/gabury1/newbie-job-hunt) | 개발 신입 · 주니어 채용 공고를 매일 아침 AI가 읽기 좋게 정리해 배달합니다 |
 
-## 🧰 다루는 것
+## 🧰 ToolBox
 
 <img src="https://skillicons.dev/icons?i=java,spring,py,fastapi,postgres,mysql,redis,elasticsearch,docker,aws,nginx,githubactions,cloudflare,linux,raspberrypi,bash&perline=8&theme=dark" alt="Java, Spring, Python, FastAPI, PostgreSQL, MySQL, Redis, Elasticsearch, Docker, AWS, NGINX, GitHub Actions, Cloudflare, Linux, Raspberry Pi, Bash">
 
 그 밖에 AWS Lambda · SQS · MQTT · TimescaleDB · Caddy · Tailscale · Claude Code · MCP
 
-## 📊 기록
+## 📊 RECORDS
 
 <img height="165" src="https://streak-stats.demolab.com/?user=gabury1&hide_border=true&background=101D2B&ring=38BDAE&fire=BB9AF7&currStreakLabel=38BDAE&sideLabels=A9B1D6&dates=565F89&currStreakNum=FFFFFF&sideNums=FFFFFF&stroke=1F2A3A" alt="GitHub streak">
 
