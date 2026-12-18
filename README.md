@@ -13,10 +13,10 @@
 | 프로젝트 | 무엇을 하나 |
 | --- | --- |
 | 🐋 [**greengorae**](https://github.com/gabury1/greengorae) | 매장 에어컨 자동 제어 IoT 서비스의 서버. 센서 보고를 받고 5분마다 매장별 제어 명령을 내려보냅니다. FastAPI · PostgreSQL · MQTT · AWS |
-| 🥚 [**newbie‑job‑hunt**](https://github.com/gabury1/newbie-job-hunt) | 개발 신입 · 주니어 채용 공고를 매일 아침 AI가 읽기 좋게 정리해 배달합니다 |
-| 🛰 [**fleetmux**](https://github.com/gabury1/fleetmux) | tmux 상태 줄 하나로 Claude Code · Codex 세션 여럿을 키 한 번에 오갑니다 |
 | 🧠 [**tm-mode**](https://github.com/T-Gates/tm-mode) | AI 코딩 에이전트가 팀의 맥락을 이어받게 하는 git 기반 팀 메모리 |
+| 🛰 [**fleetmux**](https://github.com/gabury1/fleetmux) | tmux 오케스트레이션 도구. 서버에 AI 에이전트를 항시 켜 두는 사람을 위해 만들었습니다 |
 | 📖 [**yuumi.wiki**](https://yuumi.wiki) | 개발 기술사전 웹사이트 |
+| 🥚 [**newbie‑job‑hunt**](https://github.com/gabury1/newbie-job-hunt) | 개발 신입 · 주니어 채용 공고를 매일 아침 AI가 읽기 좋게 정리해 배달합니다 |
 
 ## ✏️ 최근 글
 
