@@ -18,16 +18,6 @@
 | 📖 [**yuumi.wiki**](https://yuumi.wiki) | 개발 기술사전 웹사이트 |
 | 🥚 [**newbie‑job‑hunt**](https://github.com/gabury1/newbie-job-hunt) | 개발 신입 · 주니어 채용 공고를 매일 아침 AI가 읽기 좋게 정리해 배달합니다 |
 
-## ✏️ 최근 글
-
-<!-- BLOG-POST-LIST:START -->
-- [그린고래 설명 겸 병목 쿼리](https://velog.io/@gabury1/%EA%B7%B8%EB%A6%B0%EA%B3%A0%EB%9E%98-%EC%84%A4%EB%AA%85-%EA%B2%B8-%EB%B3%91%EB%AA%A9-%EC%BF%BC%EB%A6%AC)
-- [소마 17기, 첫 고객을 만나고, 회고](https://velog.io/@gabury1/%EC%B2%AB-%EA%B3%A0%EA%B0%9D%EC%9D%84-%EB%A7%8C%EB%82%98%EA%B3%A0-%ED%9A%8C%EA%B3%A0)
-- [Rank2Movie 서비스 명세](https://velog.io/@gabury1/%EA%B0%80%EB%B2%BC%EC%9A%B4-%EA%B8%B0%EB%8A%A5%EB%AA%85%EC%84%B8)
-- [100만원으로 백엔드 랜덤 디펜스 해보기](https://velog.io/@gabury1/100%EB%A7%8C%EC%9B%90%EC%9C%BC%EB%A1%9C-%EB%B0%B1%EC%97%94%EB%93%9C-%EB%9E%9C%EB%8D%A4-%EB%94%94%ED%8E%9C%EC%8A%A4-%ED%95%B4%EB%B3%B4%EA%B8%B0)
-- [logback Logstash 연동 config 파일](https://velog.io/@gabury1/logback-Logstash-%EC%97%B0%EB%8F%99-config-%ED%8C%8C%EC%9D%BC)
-<!-- BLOG-POST-LIST:END -->
-
 ## 🧰 다루는 것
 
 <img src="https://skillicons.dev/icons?i=java,spring,py,fastapi,postgres,mysql,redis,elasticsearch,docker,aws,nginx,githubactions,cloudflare,linux,raspberrypi,bash&perline=8&theme=dark" alt="Java, Spring, Python, FastAPI, PostgreSQL, MySQL, Redis, Elasticsearch, Docker, AWS, NGINX, GitHub Actions, Cloudflare, Linux, Raspberry Pi, Bash">
